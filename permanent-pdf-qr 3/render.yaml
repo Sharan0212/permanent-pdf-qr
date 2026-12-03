@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: le-curry-royal-menu
+    runtime: docker
+    plan: free
+    healthCheckPath: /welcome
